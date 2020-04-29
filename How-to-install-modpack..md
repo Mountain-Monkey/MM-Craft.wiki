@@ -1,5 +1,5 @@
 # Step 1 - Download the pack
-First of all, you need to download the [latest pack](https://github.com/Mountain-Monkey/MM-Craft/wiki/) of MMcraft. 
+First of all, you need to download the [latest pack](https://https://github.com/Mountain-Monkey/MM-Craft/releases/) of MMcraft. 
 Select to download the zip file. 
 
 (add picture)
