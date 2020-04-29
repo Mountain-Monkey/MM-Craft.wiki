@@ -1,3 +1,5 @@
+This a quick guide to installing the pack before it's get published as a modoack on forge and in the twitch app.
+
 # Step 1 - Download the pack
 First of all, you need to download the [latest pack](https://github.com/Mountain-Monkey/MM-Craft/releases/) of MMcraft. 
 Select to download the zip file. 
