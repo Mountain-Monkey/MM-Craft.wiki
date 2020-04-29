@@ -10,4 +10,6 @@ Open your twitch app and select mods -> Minecraft -> Create Custom Profile
 At the top of the new window click on "_import_". 
 Browse the location of the previously downloaded pack in step 1.
 
+[[https://github.com/Mountain-Monkey/MM-Craft/blob/master/Import.png|alt=Import]]
+
 # Step 3 - Play and enjoy the pack.
