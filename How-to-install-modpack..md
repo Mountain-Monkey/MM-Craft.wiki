@@ -2,7 +2,7 @@
 First of all, you need to download the [latest pack](https://github.com/Mountain-Monkey/MM-Craft/releases/) of MMcraft. 
 Select to download the zip file. 
 
-![see here.](https://imgur.com/bDZEj29)
+[[https://github.com/Mountain-Monkey/MM-Craft/blob/master/Download%20pack.png|alt=Download]]
 
 # Step 2 - Installing the pack on the Twitch app
 Open your twitch app and select mods -> Minecraft -> Create Custom Profile
